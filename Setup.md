@@ -1,3 +1,17 @@
+# Tools and languages used in this project
+
+|Tool| Description |
+|---|---|
+| NodeJS | JavaScript runtime that allows you to execute JavaScript code on the server-side. It's used to build scalable and efficient network applications, such as web servers.|
+| ExpressJS | Web application framework for Node.js. It simplifies the process of building robust and efficient web applications by providing a wide range of features and tools. |
+| HandlebarsJS | Templating engine that simplifies the generation of dynamic HTML content. It allows you to create reusable templates for your web pages.|
+| CSS | Stylesheet language used for describing the presentation of web pages, including elements like colors, layouts, and fonts. It's used to style and format your web pages.|
+| Node-fetch | JavaScript library that allows you to make HTTP requests from a Node.js application. It's used to fetch data from external sources.|
+| Plotly | Open-source JavaScript library for creating interactive, web-based data visualizations. |
+|PostgreSQL | PostgreSQL is a powerful, open-source relational database management system (RDBMS). It's used for storing and retrieving data.|
+| OpenWeatherMap API | Weather data provider that offers an API for accessing weather information. |
+| Porssisahko.net | Finnish site for monitoring electricity prices, that offer an API for accessing electricity price data. |
+
 # Node.js Installation
 Node.js can be installed from https://nodejs.org/en/download. In a production environment, it's recommended to use the latest LTS version.
 
