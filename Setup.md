@@ -10,7 +10,7 @@
 | Plotly | Open-source JavaScript library for creating interactive, web-based data visualizations. |
 |PostgreSQL | PostgreSQL is a powerful, open-source relational database management system (RDBMS). It's used for storing and retrieving data.|
 | OpenWeatherMap API | Weather data provider that offers an API for accessing weather information. |
-| Porssisahko.net | Finnish site for monitoring electricity prices, that offer an API for accessing electricity price data. |
+| Porssisahko.net | Finnish site for monitoring electricity prices, that offers an API for accessing electricity price data. |
 
 # Node.js Installation
 Node.js can be installed from https://nodejs.org/en/download. In a production environment, it's recommended to use the latest LTS version.
